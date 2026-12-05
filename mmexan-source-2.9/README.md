@@ -15,7 +15,7 @@
 
 ## Установка
 
-Скачайте APK в разделе [Releases](../../releases). Android 8.0 и выше.
+Скачайте APK в разделе [Releases](https://github.com/legendzahar/mmexan/releases/tag/v2.9). Android 8.0 и выше.
 
 ## Сборка
 
