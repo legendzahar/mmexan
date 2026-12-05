@@ -1,0 +1,3 @@
+-keep class com.memories.widget.widget.** { *; }
+-keep class * extends androidx.glance.appwidget.action.ActionCallback { *; }
+-keepclassmembers class * extends androidx.glance.appwidget.GlanceAppWidgetReceiver { *; }

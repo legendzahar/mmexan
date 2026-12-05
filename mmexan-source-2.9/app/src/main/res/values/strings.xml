@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">mmexan</string>
+    <string name="widget_label">Воспоминания</string>
+    <string name="widget_description">Фотографии с вашей датой, формой и подписью</string>
+</resources>
